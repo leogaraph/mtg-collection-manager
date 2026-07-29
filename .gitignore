@@ -25,3 +25,6 @@ ui/dist/
 *.pyc
 __pycache__/
 
+# Robot Arena — projeto separado, git próprio (ver game/README.md)
+/game/
+
