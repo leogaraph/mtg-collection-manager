@@ -1,3 +1,5 @@
+> **Arquivado em 2026-12-07.** Este projeto continua em [leogaraph/mtg-coach](https://github.com/leogaraph/mtg-coach) (repo privado), que junta mtga-coach, mtga-tracker e mtg-collection-manager com o histórico. Este repo fica só leitura.
+
 # MTG Collection Manager
 
 Gerenciador pessoal de coleção e decks de Magic: The Gathering (Arena), com
